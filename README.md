@@ -103,6 +103,7 @@ See [docs/project-structure.md](docs/project-structure.md).
 - [docs/security.md](docs/security.md): security notes
 - [docs/self-hosting.md](docs/self-hosting.md): self-hosting guidance
 - [docs/open-source.md](docs/open-source.md): public repository model
+- [docs/maintainer-guide.md](docs/maintainer-guide.md): open-source maintainer workflow
 
 ## Open Source Safety
 
