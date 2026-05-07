@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: agentic-rag-systems
+  datasource:
+    url: ${MYSQL_URL:jdbc:mysql://localhost:3306/agentic_rag}
+    username: ${MYSQL_USER:rag}
+    password: ${MYSQL_PASSWORD:rag}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
+
+ai-layer:
+  base-url: ${AI_LAYER_BASE_URL:http://localhost:8001}

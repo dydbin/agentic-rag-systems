@@ -1,0 +1,80 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.jks
+secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.python-version
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Java / Gradle / Spring
+.gradle/
+build/
+bin/
+out/
+target/
+*.class
+
+# Node / frontend
+node_modules/
+.next/
+dist/
+coverage/
+playwright-report/
+test-results/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Local runtime data
+data/
+storage/
+uploads/
+tmp/
+temp/
+mysql_data/
+redis_data/
+qdrant_storage/
+qdrant_snapshots/
+
+# Model and experiment artifacts
+checkpoints/
+adapters/
+outputs/
+wandb/
+mlruns/
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.onnx
+*.gguf
+
+# User-provided knowledge files
+private-documents/
+user-documents/
+*.sqlite
+*.db
